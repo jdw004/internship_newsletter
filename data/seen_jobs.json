@@ -107,12 +107,6 @@
     "title": "Software Engineer I, Fullstack (Post-Purchase International)",
     "url": "https://job-boards.greenhouse.io/affirm/jobs/7809761003"
   },
-  "00e03ea17ce0e496": {
-    "company": "Annapurna Labs (U.S.) Inc. - D63",
-    "first_seen": "2026-08-27",
-    "title": "Software Development Engineer Intern,",
-    "url": "https://www.amazon.jobs/en/jobs/10517567/software-development-engineer-intern-annapurna-labs-2027"
-  },
   "00e69ecfb1aebf04": {
     "company": "Waymo",
     "first_seen": "2026-09-28",
@@ -2021,6 +2015,12 @@
     "title": "Artificial Intelligence / Software Developer Intern",
     "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1"
   },
+  "0e3e03ec91d0602e": {
+    "company": "Guardant Health",
+    "first_seen": "2026-12-26",
+    "title": "Software Engineer Intern",
+    "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1"
+  },
   "0e52c069a60a02d6": {
     "company": "Vital Lyfe",
     "first_seen": "2026-11-12",
@@ -3898,12 +3898,6 @@
     "first_seen": "2026-12-03",
     "title": "Summer 2027 Software Engineering Internship",
     "url": "https://zapply.jobs/l/d/workday-tmobile-external-REQ383974?s=gh-internships-2027"
-  },
-  "1b0fb945a7588bdc": {
-    "company": "RTX",
-    "first_seen": "2026-08-27",
-    "title": "Software Engineer Intern (Summer 2027)",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-WOBURN-WB1--235-Presidential-Way--SPENCER-BLDG/Software-Engineer-Intern--Summer-2027-_01869890-1"
   },
   "1b10debf315e815c": {
     "company": "Bedrock Robotics",
@@ -10967,6 +10961,12 @@
     "title": "Software Engineering Co-op",
     "url": "https://innovativesystems.applytojob.com/apply/nPMqeNSQOo/InternCoop-Summer-2027-Software-Engineering"
   },
+  "4bf8908bdfd54d20": {
+    "company": "Tesla",
+    "first_seen": "2026-12-26",
+    "title": "Internship, Engineering Automation Software Engineer, Vehicle Engineering (Summer 2027)",
+    "url": "https://www.tesla.com/careers/search/job/291577?utm_source=zapply"
+  },
   "4bf99a7a4d407575": {
     "company": "Mercury",
     "first_seen": "2026-09-21",
@@ -12220,6 +12220,12 @@
     "first_seen": "2026-09-15",
     "title": "Software Engineer Intern (Global Payment) - 2027 Summer",
     "url": "https://zapply.jobs/l/d/bytedance-7668650945276168453?s=gh-internships-2027"
+  },
+  "5490c23ff38b38ed": {
+    "company": "Tesla",
+    "first_seen": "2026-12-26",
+    "title": "Internship, Software Engineer, Robotaxi (Summer 2027)",
+    "url": "https://www.tesla.com/careers/search/job/291830?utm_source=zapply"
   },
   "54931606273a372e": {
     "company": "Space Kinetic",
@@ -14518,6 +14524,12 @@
     "first_seen": "2026-10-09",
     "title": "Intern - NRad & Nuclear/Systems Engineer - Summer 2027",
     "url": "https://zapply.jobs/l/d/lever-cfsenergy-a05832ae-41df-4e2d-ab86-dd3e2c4877d4?s=gh-internships-2027"
+  },
+  "6406956bc4d45850": {
+    "company": "Tesla",
+    "first_seen": "2026-12-26",
+    "title": "Internship, Engineering Automation Software Engineer, Vehicle Engineering (Summer 2027)",
+    "url": "https://www.tesla.com/careers/search/job/291577?utm_source=zapply"
   },
   "640b3306af5bdda3": {
     "company": "Waymo",
@@ -18406,6 +18418,12 @@
     "first_seen": "2026-10-06",
     "title": "Micro-Grid Systems Engineering Co-Op",
     "url": "https://zapply.jobs/l/d/workday-generac-external-JR17249?s=gh-internships-2027"
+  },
+  "7d846ceea0ee9d43": {
+    "company": "Guardant Health",
+    "first_seen": "2026-12-26",
+    "title": "Software Engineer Intern",
+    "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1"
   },
   "7da686ac3fca0873": {
     "company": "Robinhood",
@@ -22349,6 +22367,12 @@
     "title": "Software Engineering Intern",
     "url": "https://go.vansh.nyc/5U"
   },
+  "97a675ceefd77689": {
+    "company": "Tesla",
+    "first_seen": "2026-12-26",
+    "title": "Internship, Software Engineer, Robotaxi (Summer 2027)",
+    "url": "https://www.tesla.com/careers/search/job/291830?utm_source=zapply"
+  },
   "97b16d7ef5d90f72": {
     "company": "AbbVie",
     "first_seen": "2026-12-20",
@@ -23159,12 +23183,6 @@
     "title": "Machine Learning Engineer Intern, E-Commerce Recommendation Mall",
     "url": "https://go.vansh.nyc/Cw"
   },
-  "9df2b6ff4cd45957": {
-    "company": "Leidos",
-    "first_seen": "2026-08-27",
-    "title": "Software Developer Co-op",
-    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Bethesda-MD/Software-Developer-Co-op_R-00190766"
-  },
   "9df46fafc592c971": {
     "company": "CACI",
     "first_seen": "2026-10-12",
@@ -23332,12 +23350,6 @@
     "first_seen": "2026-12-21",
     "title": "Strategic Student Program Software Engineering Intern",
     "url": "https://jobs.sw.siemens.com/costa-mesa-ca/strategic-student-program-software-engineering-intern-pes-summer-2027/A78615649FF942038F14C54AA5A88D55/job"
-  },
-  "9f2aab48e974e069": {
-    "company": "Leidos",
-    "first_seen": "2026-08-27",
-    "title": "Systems Engineering Intern",
-    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Odenton-MD/Systems-Engineering-Intern_R-00190647"
   },
   "9f37e9805d4d1cc3": {
     "company": "Zebra Technologies",
@@ -24580,12 +24592,6 @@
     "first_seen": "2026-12-24",
     "title": "Software Engineering Intern - Summer 2027",
     "url": "https://lockheedmartin.eightfold.ai/careers/job/996477854794?utm_source=zapply"
-  },
-  "a81a36954aa17cab": {
-    "company": "Ambarella",
-    "first_seen": "2026-08-27",
-    "title": "Software Development Engineer Intern",
-    "url": "https://ambarella.wd108.myworkdayjobs.com/ambarella/job/US-Headquarters/Software-Development-Engineer-Intern_JR100366-1"
   },
   "a821d3db25b62402": {
     "company": "Illinois Tool Works",
@@ -26939,12 +26945,6 @@
     "title": "CSG Software Engineering Undergraduate Intern",
     "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/298217"
   },
-  "b818d37d5fa60f51": {
-    "company": "Leidos",
-    "first_seen": "2026-08-27",
-    "title": "Software Engineering & AI Intern",
-    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Software-Engineering---AI-Intern_R-00190648"
-  },
   "b81f1a1fc70d9bc4": {
     "company": "Micron",
     "first_seen": "2026-11-12",
@@ -27743,12 +27743,6 @@
     "title": "Agent Evaluation & Evolution Machine Learning Engineer Intern (AML-Ark-US) - 2027 Summer",
     "url": "https://joinbytedance.com/search/7672391300141877557?utm_source=zapply"
   },
-  "bdfcc634b9e5b723": {
-    "company": "Ambarella",
-    "first_seen": "2026-08-27",
-    "title": "Software Engineer Intern",
-    "url": "https://ambarella.wd108.myworkdayjobs.com/ambarella/job/US-Headquarters/Software-Engineer-Intern_JR100363"
-  },
   "be09a9a62d693ac8": {
     "company": "ByteDance",
     "first_seen": "2026-12-24",
@@ -28018,12 +28012,6 @@
     "first_seen": "2026-10-25",
     "title": "Software Engineering Intern",
     "url": "https://go.vansh.nyc/7o"
-  },
-  "c001d35384dbbc7e": {
-    "company": "NVIDIA",
-    "first_seen": "2026-08-27",
-    "title": "Developer Technology Engineering Intern - 2027",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Beijing/Developer-Technology-Engineering-Intern---2027_JR2024122"
   },
   "c00257138b2c3d3b": {
     "company": "Tesla",
@@ -29392,12 +29380,6 @@
     "first_seen": "2026-09-29",
     "title": "Display Systems Engineering Co-Op (Summer/Fall 2027) - Onsite",
     "url": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01868917?s=gh-internships-2027"
-  },
-  "c89f3529fb80b56f": {
-    "company": "RTX",
-    "first_seen": "2026-08-27",
-    "title": "Software Engineering Intern (Summer 2",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-PA-STATE-COLLEGE-5A--302-Science-Park-Rd--BLDG-5A/Software-Engineer-Intern--Summer-2027-_01868801"
   },
   "c8b2f54d952a224b": {
     "company": "Keysight Technologies",
@@ -30976,12 +30958,6 @@
     "first_seen": "2026-11-04",
     "title": "Systems Engineer Intern",
     "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Germantown-Maryland/XMLNAME-2027-Summer-Internship--US----Systems-Engineer_JR103659"
-  },
-  "d3c25c1e499a493b": {
-    "company": "RTX",
-    "first_seen": "2026-08-27",
-    "title": "Software Engineering Intern (Summer 2",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AL-HUNTSVILLE-401--401-Jan-Davis-Dr-NW--JAN-DAVIS-401/Software-Engineering-Intern--Summer-2027-_01870007"
   },
   "d3cb753e296385c6": {
     "company": "Zebra",
